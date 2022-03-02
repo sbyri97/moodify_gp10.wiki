@@ -29,3 +29,16 @@ _**Acceptance Criteria**_
 _**Acceptance Criteria**_
 
 - [ ] A demo user login button is clearly visible on both the /signup and /sign-in pages.
+
+## Search
+
+### Songs & Friends
+
+* As a signed in user, I want to be able to use the search feature to find songs and other users.
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a search bar at the top of the page. (or do we want when we click the search button)
+- [ ] The search button should find by all songs, albums, or artists.
+- [ ] The search button should find users by full name.
+- [ ] (should the search automatically populate or only when you click the search).
