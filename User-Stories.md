@@ -78,12 +78,10 @@ _**Acceptance Criteria**_
 
 ## Following users
 
-* As a signed in user, I want to be able to play/pause music without interruption anywhere within the application 
+* As a signed in user, I want to be able to follow users and be followed by users. 
 
 _**Acceptance Criteria**_
 
-- [ ] The Playbar should be visible from any page within the application 
-- [ ] The Playbar will display the play/pause button, the duration and current time spot of the currently playing song on a progress bar, and the song and artist name
-- [ ] A user can pause a playing song or play a paused song by clicking the play or pause button 
-- [ ] A user can go to a different time spot in the song by clicking or dragging along the progress bar  
+- [ ] Any logged in user can search for another user in the search bar and choose to follow them 
+- [ ] Any logged in user cam follow and unfollow another user 
 
