@@ -20,7 +20,7 @@
 * Logged in users can listen to a song while navigating the site.
 * The player controls (play, pause) will remain visible as the logged in user navigates the site.
 
-### 5. Friending Users
+### 5. Following Users
 * Logged in users can follow other users.
 * Logged in users can stop following other users.
 * Logged in users can view who follows them.
