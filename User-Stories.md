@@ -42,3 +42,18 @@ _**Acceptance Criteria**_
 - [ ] The search button should find by all songs, albums, or artists.
 - [ ] The search button should find users by full name.
 - [ ] (should the search automatically populate or only when you click the search).
+
+## Playlists
+
+### Songs & Playlists
+
+* As a signed in user, I want to be able to view, create, edit, and delete my playlists.
+
+_**Acceptance Criteria**_
+
+- [ ] The My Playlists page has buttons to add a new playlist, edit a playlist title, and delete a playlist.
+- [ ] There is a My Playlists page which lists all of a user's playlists.
+- [ ] Each playlist on the My Playlists page links to a Playlist detail page that lists all songs/details on a playlist.
+- [ ] The Playlist detail page has a button to add songs to the playlist. 
+- [ ] The Playlist detail page has a delete button on each song so users can delete a song from a playlist
+
