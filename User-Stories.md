@@ -45,8 +45,6 @@ _**Acceptance Criteria**_
 
 ## Playlists
 
-### Songs & Playlists
-
 * As a signed in user, I want to be able to view, create, edit, and delete my playlists.
 
 _**Acceptance Criteria**_
@@ -56,6 +54,16 @@ _**Acceptance Criteria**_
 - [ ] Each playlist on the My Playlists page links to a Playlist detail page that lists all songs/details on a playlist.
 - [ ] The Playlist detail page has a button to add songs to the playlist. 
 - [ ] The Playlist detail page has a delete button on each song so users can delete a song from a playlist
+- [ ] Each playlist has a mood tag associated with it.
+
+## Moodtags (TO DO: we need to discuss this one as a group)
+
+* As a signed in user, I want to be able to select my mood.
+
+_**Acceptance Criteria**_
+
+- [ ] There is a button on the splash page to select your mood, this triggers a mood-related color scheme.
+- [ ] The user's mood related playlists show, all songs/playlists are still searchable.
 
 ## Continuous Play
 
