@@ -82,6 +82,8 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] Any logged in user can search for another user in the search bar and choose to follow them 
-- [ ] Any logged in user cam follow and unfollow another user 
+- [ ] In the search bar, any logged in user can search for another user
+- [ ] Once user is found, you will see their name & picture
+- [ ] You can choose to click on "Follow" next to their name to follow them or "Unfollow" if you are already following them and wish not to
+- [ ] By clicking on another user you follow you can view their playlists
 
