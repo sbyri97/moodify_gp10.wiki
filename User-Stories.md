@@ -83,7 +83,8 @@ _**Acceptance Criteria**_
 _**Acceptance Criteria**_
 
 - [ ] In the search bar, any logged in user can search for another user
-- [ ] Once user is found, you will see their name & picture
+- [ ] Once user is found, you will see their basic information(name, picture, followers...)
 - [ ] You can choose to click on "Follow" next to their name to follow them or "Unfollow" if you are already following them and wish not to
-- [ ] By clicking on another user you follow you can view their playlists
+- [ ] By viewing followed user profile you can view their playlists
+- [ ] Logged in user can click on their own profile and see who follows them
 
