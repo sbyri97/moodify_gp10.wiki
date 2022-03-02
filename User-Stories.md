@@ -1,0 +1,31 @@
+## Login/Logout
+
+### Sign Up
+
+* As an unregistered user, I want to be able to sign up for the website via a sign-up form, so I can use the site's functionality.
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a modal pop up that shows the sign up form.
+- [ ] The modal pop up should also have a link to login.
+- [ ] The form modal should have a textbox for email, password, confirm password and full name.
+- [ ] When the continue button is clicked the modal should close and should be redirected to splash page.
+
+### Login
+
+* As an unauthorized user, I want to be able to sign into my account, so that I can access the site's functionality specific to my account
+
+_**Acceptance Criteria**_
+
+- [ ] There should be a modal pop up that shows the login form.
+- [ ] The modal pop up should also have a link to sign up.
+- [ ] The form modal should have a textbox for email and password.
+- [ ] When the login button is clicked the modal should close and should be redirected to splash page.
+
+### Demo user
+
+* As an unregistered user and unauthorized user, I would like to be able to sign in as a demo user, so that I can explore the site's functionality without signing up
+
+_**Acceptance Criteria**_
+
+- [ ] A demo user login button is clearly visible on both the /signup and /sign-in pages.
