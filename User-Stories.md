@@ -63,8 +63,9 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] There is a button on the splash page modal for logged in users to select their mood if they want. This brings them to the logged in splash/homepage with the selected mood theme as well as Moodify's mood playlists and the user's playlists associated with the selected mood tag. If the user does not select a mood with the "not in the mood button" it brings them to the  
-- [ ] The user's mood related playlists show, all songs/playlists are still searchable.
+- [ ] There is a button on the splash page modal for logged in users to select their mood if they want. This brings them to the logged in splash/homepage with the selected mood theme as well as Moodify's mood playlists and the user's playlists associated with the selected mood tag. 
+- [ ] If the user does not select a mood with the "not in the mood button" it brings them to the sad-themed (or happy-themed?) mood splash page.  
+- [ ] The logged-in user moody splash page will be themed according to the selected mood. 
 
 ## Continuous Play
 
