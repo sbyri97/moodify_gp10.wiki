@@ -57,7 +57,7 @@ _**Acceptance Criteria**_
 - [ ] The Playlist detail page has a delete button on each song so users can delete a song from a playlist.
 - [ ] Each playlist has a mood tag associated with it (optional)
 
-## Moodtags 
+## Mood Tags
 
 * As a signed in user, I want to be able to select my mood.
 
