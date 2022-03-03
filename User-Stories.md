@@ -38,10 +38,11 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] There should be a search bar at the top of the page. (or do we want when we click the search button)
-- [ ] The search button should find by all songs, albums, or artists.
-- [ ] The search button should find users by full name.
-- [ ] (should the search automatically populate or only when you click the search).
+- [ ] Clickable search button that brings up the search bar within a modal.
+- [ ] Search modal should have moody cards.  
+- [ ] The search modal should find by all songs, albums, or artists.
+- [ ] The search modal should find users by full name and/or username.
+- [ ] Search should populate data when a user stops typing in the search bar (onChange).
 
 ## Playlists
 
@@ -49,12 +50,12 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] The My Playlists page has buttons to add a new playlist, edit a playlist title, and delete a playlist.
-- [ ] There is a My Playlists page which lists all of a user's playlists.
-- [ ] Each playlist on the My Playlists page links to a Playlist detail page that lists all songs/details on a playlist.
-- [ ] The Playlist detail page has a button to add songs to the playlist. 
-- [ ] The Playlist detail page has a delete button on each song so users can delete a song from a playlist
-- [ ] Each playlist has a mood tag associated with it.
+- [ ] Logged-in users should have a Playlist section on the left nav bar, as well as "Create Playlist" button. 
+- [ ] The Playlist Detail page has buttons to add songs, edit a playlist title, and delete a playlist.
+- [ ] Each playlist on the Playlist section of the navbar links to the Playlist detail page that lists all songs/details on a playlist.
+- [ ] The Playlist detail page has a button to add songs to the playlist (brings up the search modal). 
+- [ ] The Playlist detail page has a delete button on each song so users can delete a song from a playlist.
+- [ ] Each playlist has a mood tag associated with it (optional)
 
 ## Moodtags (TO DO: we need to discuss this one as a group)
 
@@ -62,19 +63,20 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] There is a button on the splash page to select your mood, this triggers a mood-related color scheme.
+- [ ] There is a button on the splash page modal for logged in users to select their mood if they want. This brings them to the logged in splash/homepage with the selected mood theme as well as Moodify's mood playlists and the user's playlists associated with the selected mood tag. If the user does not select a mood with the "not in the mood button" it brings them to the  
 - [ ] The user's mood related playlists show, all songs/playlists are still searchable.
 
 ## Continuous Play
 
-* As a signed in user, I want to be able to play/pause music without interruption anywhere within the application 
+* As a signed in user, I want to be able to play/pause music without interruption anywhere within the application. 
 
 _**Acceptance Criteria**_
 
-- [ ] The Playbar should be visible from any page within the application 
-- [ ] The Playbar will display the play/pause button, the duration and current time spot of the currently playing song on a progress bar, and the song and artist name
-- [ ] A user can pause a playing song or play a paused song by clicking the play or pause button 
-- [ ] A user can go to a different time spot in the song by clicking or dragging along the progress bar  
+- [ ] The Playbar should be visible from any page within the application. 
+- [ ] The Playbar will display the play/pause button, the duration and current time spot of the currently playing song on a progress bar, the song name, artist name, album art. 
+- [ ] A user can pause a playing song or play a paused song by clicking the play or pause button. 
+- [ ] A user can go to a different time spot in the song by clicking or dragging along the progress bar.  
+- [ ] A user can change the volume using volume controls.
 
 ## Following users
 
@@ -82,9 +84,8 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] In the search bar, any logged in user can search for another user
-- [ ] Once user is found, you will see their basic information(name, picture, followers...)
-- [ ] You can choose to click on "Follow" next to their name to follow them or "Unfollow" if you are already following them and wish not to
-- [ ] By viewing followed user profile you can view their playlists
-- [ ] Logged in user can click on their own profile and see who follows them
+- [ ] In the search bar, any logged in user can search for another user.
+- [ ] Once user is selected from search results, you will see their basic information(name, head icon, playlists).
+- [ ] You can choose to click on "Follow" button next to their name to follow them or "Unfollow" button if you are already following them and wish not to.
+- [ ] Logged in user can click on their own profile and see how many people follow them and their own playlists.
 
