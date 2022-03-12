@@ -14,7 +14,7 @@
 
 ### 3. Search
 * Logged in users can search by song, artist, or album.
-* Logged in users can also search for friends.
+* Logged in users can also search for other users.
 
 ### 4. Continuous Play
 * Logged in users can listen to a song while navigating the site.
@@ -23,7 +23,7 @@
 ### 5. Following Users
 * Logged in users can follow other users.
 * Logged in users can stop following other users.
-* Logged in users can view who follows them.
+* Logged in users can view how many people follow them.
 * Following users can see their friends playlists.
 
 ### 6. Hosting on Heroku 
