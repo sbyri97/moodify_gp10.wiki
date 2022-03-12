@@ -7,8 +7,7 @@
 _**Acceptance Criteria**_
 
 - [ ] There should be a modal pop up that shows the sign up form.
-- [ ] The modal pop up should also have a link to login.
-- [ ] The form modal should have a textbox for email, password, confirm password and full name.
+- [ ] The form modal should have a textbox for email, password, confirm password, first name, username, and last name.
 - [ ] When the continue button is clicked the modal should close and should be redirected to splash page.
 
 ### Login
@@ -18,7 +17,6 @@ _**Acceptance Criteria**_
 _**Acceptance Criteria**_
 
 - [ ] There should be a modal pop up that shows the login form.
-- [ ] The modal pop up should also have a link to sign up.
 - [ ] The form modal should have a textbox for email and password.
 - [ ] When the login button is clicked the modal should close and should be redirected to splash page.
 
@@ -32,17 +30,17 @@ _**Acceptance Criteria**_
 
 ## Search
 
-### Songs & Friends
+### Songs, Albums, Artists, and Users
 
-* As a signed in user, I want to be able to use the search feature to find songs and other users.
+* As a signed in user, I want to be able to use the search feature to find songs, albums, artists, and other users.
 
 _**Acceptance Criteria**_
 
 - [ ] Clickable search button that brings up the search bar within a modal.
-- [ ] Search modal should have moody cards.  
+- [ ] Search page background shows playlists.  
 - [ ] The search modal should find by all songs, albums, or artists.
 - [ ] The search modal should find users by full name and/or username.
-- [ ] Search should populate data when a user stops typing in the search bar (onChange).
+- [ ] Search should populate data when a user stops typing in the search bar.
 
 ## Playlists
 
@@ -55,7 +53,7 @@ _**Acceptance Criteria**_
 - [ ] Each playlist on the Playlist section of the navbar links to the Playlist detail page that lists all songs/details on a playlist.
 - [ ] The Playlist detail page has a button to add songs to the playlist (brings up the search modal). 
 - [ ] The Playlist detail page has a delete button on each song so users can delete a song from a playlist.
-- [ ] Each playlist has a mood tag associated with it (optional)
+- [ ] Each playlist has a mood tag associated with it
 
 ## Mood Tags
 
@@ -63,9 +61,8 @@ _**Acceptance Criteria**_
 
 _**Acceptance Criteria**_
 
-- [ ] There is a button on the splash page modal for logged in users to select their mood if they want. This brings them to the logged in splash/homepage with the selected mood theme as well as Moodify's mood playlists and the user's playlists associated with the selected mood tag. 
-- [ ] If the user does not select a mood with the "not in the mood button" it brings them to the sad-themed (or happy-themed?) mood splash page.  
-- [ ] The logged-in user moody splash page will be themed according to the selected mood. 
+- [ ] There is a card on the splash page modal for logged in users to select their mood if they want. This brings them to the mood playlist page, rendering all Moodify's playlists related to the selected mood. 
+- [ ] Detail stylings on a playlist detail page or mood page change color based on the mood selected or the mood of the playlist.
 
 ## Continuous Play
 
